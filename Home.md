@@ -1,4 +1,26 @@
 # Bem vindos à Wiki do projeto Simulados!
 
-## Acesse nosso Documento de Arquiteura e Projeto Detalhado:
+### Acesse nosso Documento de Arquiteura e Projeto Detalhado:
 [Documento de Arquiteura e Projeto Detalhado -  Overleaf](https://www.overleaf.com/read/nvwvftvfxpfb)
+
+
+### Membros do Time 2018/2
+| Nome                                    | e-mail acadêmico                    | Ages |
+| :---                                    | :---                                | :--- |
+| ALAN DE OLIVEIRA QUADROS                | alan.quadros@acad.pucrs.br          | III  |
+| ANDRE LUIZ MARQUES MACRINI LEITE        | andre.leite.001@acad.pucrs.br       | I    |  
+| EDUARDO JOSÉ SILVA                      | eduardo.silva.006@acad.pucrs.br     | II   | 
+| EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    | 
+| FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |
+| FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |
+| FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |
+| GABRIEL CASTRO SILVA                    | gabriel.silva.010@acad.pucrs.br     | I    |
+| GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |
+| GUILHERME HENRIQUE DRAGHETTI            | guilherme.draghetti@acad.pucrs.br   | II   |
+| HOMERO JUNIOR LEITTE DE OLIVEIRA SANTOS | homero.santos.001@acad.pucrs.br     | III  |
+| ISRAEL DEORCE SILVEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |
+| LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |
+| LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |
+| MATHEUS ANTUNES MALTA RIBEIRO           | matheus.malta@acad.pucrs.br         | I    |
+| RENAN PIRES VAZ                         | renan.vaz@acad.pucrs.br             | I    |
+| RICARDO BORGES DA SILVA                 | ricardo.silva.009@acad.pucrs.br     | III  |
