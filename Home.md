@@ -9,8 +9,8 @@
 | :---                                    | :---                                | :--- |        :---:         |
 | ALAN DE OLIVEIRA QUADROS                | alan.quadros@acad.pucrs.br          | III  |         Sim          |
 | ANDRE LUIZ MARQUES MACRINI LEITE        | andre.leite.001@acad.pucrs.br       | I    |                      |  
-| EDUARDO JOSÉ SILVA                      | eduardo.silva.006@acad.pucrs.br     | II   |                      | 
-| EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    |                      | 
+| EDUARDO JOSÉ SILVA                      | eduardo.silva.006@acad.pucrs.br     | II   |         Sim          | 
+| EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    |         Sim          | 
 | FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |                      |
 | FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |                      |
 | FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |                      |
