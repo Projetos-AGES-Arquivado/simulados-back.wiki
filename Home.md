@@ -22,5 +22,5 @@
 | LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |                      |
 | LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |                      |
 | MATHEUS ANTUNES MALTA RIBEIRO           | matheus.malta@acad.pucrs.br         | I    |         Sim          |
-| RENAN PIRES VAZ                         | renan.vaz@acad.pucrs.br             | I    |                      |
+| RENAN PIRES VAZ                         | renan.vaz@acad.pucrs.br             | I    |         Sim          |
 | RICARDO BORGES DA SILVA                 | ricardo.silva.009@acad.pucrs.br     | III  |         Sim          |                      
