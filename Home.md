@@ -11,12 +11,12 @@
 | ANDRE LUIZ MARQUES MACRINI LEITE        | andre.leite.001@acad.pucrs.br       | I    |                      |  
 | EDUARDO JOSÉ SILVA                      | eduardo.silva.006@acad.pucrs.br     | II   |         Sim          | 
 | EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    |         Sim          | 
-| FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |                      |
+| FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |         Sim          |
 | FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |                      |
 | FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |                      |
 | GABRIEL CASTRO SILVA                    | gabriel.silva.010@acad.pucrs.br     | I    |                      |
-| GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |                      |
-| GUILHERME HENRIQUE DRAGHETTI            | guilherme.draghetti@acad.pucrs.br   | II   |                      |
+| GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |         Sim          |
+| GUILHERME HENRIQUE DRAGHETTI            | guilherme.draghetti@acad.pucrs.br   | II   |         Sim          |
 | HOMERO JUNIOR LEITTE DE OLIVEIRA SANTOS | homero.santos.001@acad.pucrs.br     | III  |         Sim          |
 | ISRAEL DEORCE SILVEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |         Sim          |
 | LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |                      |
