@@ -1,8 +1,10 @@
 # Bem vindos à Wiki do projeto Simulados!
 
+### Acesse nosso Kanban:
+[Kanban Simulados - Trello](https://trello.com/b/jHshzlYF/simulados)
+
 ### Acesse nosso Documento de Arquiteura e Projeto Detalhado:
 [Documento de Arquiteura e Projeto Detalhado -  Overleaf](https://www.overleaf.com/read/nvwvftvfxpfb)
-
 
 ### Membros do Time 2018/2
 | Nome                                    | e-mail acadêmico                    | Ages | Adicionado no GitHub |
