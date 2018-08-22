@@ -1,9 +1,9 @@
 Página da Wiki referente ao banco de dados
 
-# Modelo Entidade Relacionamento
+###  Modelo Entidade Relacionamento
 
-# Script DDL
+###  Script DDL
 
-# Script DML
+###  Script DML
 
-# Instruções de Instalação
+###  Instruções de Instalação
