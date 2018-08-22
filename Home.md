@@ -15,13 +15,13 @@
 | EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    |         Sim          | 
 | FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |         Sim          |
 | FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |                      |
-| FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |                      |
+| FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |         Sim          |
 | GABRIEL CASTRO SILVA                    | gabriel.silva.010@acad.pucrs.br     | I    |         Sim          |
 | GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |         Sim          |
 | GUILHERME HENRIQUE DRAGHETTI            | guilherme.draghetti@acad.pucrs.br   | II   |         Sim          |
 | HOMERO JUNIOR LEITTE DE OLIVEIRA SANTOS | homero.santos.001@acad.pucrs.br     | III  |         Sim          |
 | ISRAEL DEORCE SILVEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |         Sim          |
-| LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |                      |
+| LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |         Sim          |
 | LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |                      |
 | MATHEUS ANTUNES MALTA RIBEIRO           | matheus.malta@acad.pucrs.br         | I    |         Sim          |
 | RENAN PIRES VAZ                         | renan.vaz@acad.pucrs.br             | I    |         Sim          |
