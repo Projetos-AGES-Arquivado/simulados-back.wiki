@@ -17,7 +17,7 @@
 | EDUARDO JOSÉ SILVA                      | eduardo.silva.006@acad.pucrs.br     | II   |         Sim          | 
 | EDUARDO LIMA DORNELLES                  | eduardo.dornelles.001@acad.pucrs.br | I    |         Sim          | 
 | FÁBIO HENRIQUE SILVA DE ALMEIDA         | fabio.almeida.001@acad.pucrs.br     | IV   |         Sim          |
-| FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |                      |
+| FABRICIO RODRIGUES PUJOL                | fabricio.pujol@acad.pucrs.br        | II   |         Sim          |
 | FREDERICO DE MORAES THOFEHRN            | frederico.thofehrn@acad.pucrs.br    | I    |         Sim          |
 | GABRIEL CASTRO SILVA                    | gabriel.silva.010@acad.pucrs.br     | I    |         Sim          |
 | GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |         Sim          |
