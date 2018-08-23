@@ -1,5 +1,8 @@
 # Bem vindos à Wiki do projeto Simulados!
 
+### Cronograma:
+[Cronograma](Cronograma)
+
 ### Acesse nosso Kanban:
 [Kanban Simulados - Trello](https://trello.com/b/jHshzlYF/simulados)
 
