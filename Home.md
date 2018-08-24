@@ -3,10 +3,13 @@
 ### Cronograma:
 [Cronograma](Cronograma)
 
-### Acesse nosso Kanban:
+### Kanban:
 [Kanban Simulados - Trello](https://trello.com/b/jHshzlYF/simulados)
 
-### Acesse nosso Documento de Arquiteura e Projeto Detalhado:
+### Gráfico Burndown:
+[Burndown](https://docs.google.com/spreadsheets/d/1hvkpPdLj8oGGiqzth9rbupEFoj4_2VWzbxhGiFxzodU/edit#gid=0)
+
+### Documento de Arquiteura e Projeto Detalhado:
 [Documento de Arquiteura e Projeto Detalhado -  Overleaf](https://www.overleaf.com/read/nvwvftvfxpfb)
 
 ### Membros do Time 2018/2
@@ -25,7 +28,7 @@
 | HOMERO JUNIOR LEITTE DE OLIVEIRA SANTOS | homero.santos.001@acad.pucrs.br     | III  |         Sim          |
 | ISRAEL DEORCE SILVEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |         Sim          |
 | LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |         Sim          |
-| LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |                      |
+| LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |         Sim          |
 | MATHEUS ANTUNES MALTA RIBEIRO           | matheus.malta@acad.pucrs.br         | I    |         Sim          |
 | RENAN PIRES VAZ                         | renan.vaz@acad.pucrs.br             | I    |         Sim          |
 | RICARDO BORGES DA SILVA                 | ricardo.silva.009@acad.pucrs.br     | III  |         Sim          |                      
