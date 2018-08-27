@@ -26,7 +26,7 @@ teste
 | GREGORY SILVEIRA LAGRANHA               | gregory.lagranha@acad.pucrs.br      | II   |         Sim          |
 | GUILHERME HENRIQUE DRAGHETTI            | guilherme.draghetti@acad.pucrs.br   | II   |         Sim          |
 | HOMERO JUNIOR LEITTE DE OLIVEIRA SANTOS | homero.santos.001@acad.pucrs.br     | III  |         Sim          |
-| ISRAEL DEORCE SILVEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |         Sim          |
+| ISRAEL DEORCE VIEIRA JÚNIOR           | israel.deorce@acad.pucrs.br         | III  |         Sim          |
 | LUCAS CERQUEIRA STEIN                   | lucas.cerqueira@acad.pucrs.br       | I    |         Sim          |
 | LUIS FILIPE NOVO CAMPANI DA SILVA       | luis.novo@acad.pucrs.br             | IV   |         Sim          |
 | MATHEUS ANTUNES MALTA RIBEIRO           | matheus.malta@acad.pucrs.br         | I    |         Sim          |
