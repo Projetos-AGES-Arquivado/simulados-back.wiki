@@ -12,7 +12,7 @@ Isso é importante para que fique registrado quem foi o autor do commit:
 
 * **$ git config --global user.name "John Doe"**
 
-* **$ git config --global user.email johndoe@example.com**
+* **$ git config --global user.email johndoe@acad.pucrs.br**
 
 <br>
 **Trabalhando com Branches (trocar, criar, deletar)**
