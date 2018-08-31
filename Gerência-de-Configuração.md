@@ -48,7 +48,7 @@ ___ou
 
 ### Git Flow - Estratégia de Branching
 
-[Imgur](https://i.imgur.com/ryE6foq.png)
+![GitFlow](https://imgur.com/ryE6foq)
 
 ---
 
