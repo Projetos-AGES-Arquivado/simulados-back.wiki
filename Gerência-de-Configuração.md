@@ -44,8 +44,11 @@ ___ou
 
 * **$ git push** -> Enviará todos os commits para a branch remota
 
+---
 
 ### Git Flow - Estratégia de Branching
+
+[Imgur](https://i.imgur.com/ryE6foq.png)
 
 ---
 
