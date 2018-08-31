@@ -15,7 +15,7 @@ Isso é importante para que fique registrado quem foi o autor do commit:
 * **$ git config --global user.email johndoe@example.com**
 
 
-* **Trabalhando com Branches (trocar, criar, deletar)**
+**Trabalhando com Branches (trocar, criar, deletar)**
 
 * **$ git branch -a** -> Mostrar todas as branches do repositorio (as locais em branco e as remotas em vermelho)
 
