@@ -14,7 +14,7 @@ Isso é importante para que fique registrado quem foi o autor do commit:
 
 * **$ git config --global user.email johndoe@example.com**
 
-
+<br>
 **Trabalhando com Branches (trocar, criar, deletar)**
 
 * **$ git branch -a** -> Mostrar todas as branches do repositorio (as locais em branco e as remotas em vermelho)
@@ -27,7 +27,7 @@ Isso é importante para que fique registrado quem foi o autor do commit:
 
 * **$ git push origin --delete {nomeDaBranch}** -> Deleta uma branch remota
 
-
+<br>
 **Fazendo Commits Local e Remotamente**
 
 * **$ git status** -> Verifica a situacao atual da branch local e remota (se ha diferencas)
@@ -45,12 +45,14 @@ ___ou
 * **$ git push** -> Enviará todos os commits para a branch remota
 
 ---
+<br>
 
 ### Git Flow - Estratégia de Branching
 
 ![GitFlow](https://i.imgur.com/ryE6foq.png)
 
 ---
+<br>
 
 ### Git Rebase e Merge de Conflitos
 
