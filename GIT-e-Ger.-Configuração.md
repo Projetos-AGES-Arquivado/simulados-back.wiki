@@ -56,7 +56,7 @@ ___ou
 
 ### Git Rebase e Merge de Conflitos
 
-* **$ git rebase {nomeDaBranch}** -> Trará as mudancas da branch "nomeDaBranch" para a branch atual para serem tratadas localmente. (não altera diretamente a branch remota)
+* **$ git pull --rebase {nomeDaBranch}** -> Trará as mudancas da branch "nomeDaBranch" para a branch atual para serem tratadas localmente. (não altera diretamente a branch remota)
 
 * **$ git merge {nomeDaBranch}** -> Irá juntar as mudancas da branch "{nomeDaBranch}" para a branch atual, ou seja, a partir da dev, pode ser feito o merge de outra branch, que então atualizará a dev. Um comando push eh necessario para completar o processo.
 
