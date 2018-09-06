@@ -36,10 +36,13 @@ Revisores: Fábio Almeida, Fabrício Pujol.
 	
 	Abrir arquivo: simulados-back\app\config\config.json 
 	
-	e garantir que o teu workbench esteja configurado de acordo com as informações no arquivo.
+	e garantir que o teu workbench esteja configurado de acordo com as informações contidas no arquivo.
         
 4. Inicie a API e ele irá gerar as tabelas automaticamente se elas ainda não existirem:
+
 	$ npm install
+
 	$ npm start
+
 	Acesse no navegador e verifique a mensagem "Welcome Stranger":
 	http://localhost:3000
