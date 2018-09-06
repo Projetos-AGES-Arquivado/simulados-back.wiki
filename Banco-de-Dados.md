@@ -22,7 +22,7 @@ Revisores: Fábio Almeida, Fabrício Pujol.
 
 ---
 
-###  Instruções para Configurar o Servidor MySQL local (facil)
+###  Instruções para Configurar o Servidor MySQL local (fácil)
 
 1. Instalar o XAMPP e ligar o Servidor MySQL
 
