@@ -3,7 +3,7 @@
 ## Arquitetura
 
 ## Diagrama de Deployment
-![Deployment Diagram](https://i.imgur.com/4Hakom6.png)
+![Deployment Diagram](https://i.imgur.com/BMu3qTO.png)
 
 ### Diagrama de Componentes
 
