@@ -9,7 +9,7 @@
 
 * REST_API
 
-![API-ComponentDiagram](https://i.imgur.com/uJ3rB3q.png)
+![API-ComponentDiagram](https://i.imgur.com/NdTRJk1.png)
 
 ---
 
