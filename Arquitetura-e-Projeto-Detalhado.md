@@ -2,6 +2,12 @@
 
 ## Arquitetura
 
+## Diagrama de Deployment
+![Deployment Diagram](https://i.imgur.com/4Hakom6.png)
+
+### Diagrama de Componentes
+![API-ComponentDiagram](https://i.imgur.com/uJ3rB3q.png)
+
 ---
 
 ## Projeto Detalhado
