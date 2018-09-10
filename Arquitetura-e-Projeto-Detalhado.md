@@ -7,7 +7,7 @@
 
 ### Diagrama de Componentes
 
-REST_API
+* REST_API
 ![API-ComponentDiagram](https://i.imgur.com/uJ3rB3q.png)
 
 ---
