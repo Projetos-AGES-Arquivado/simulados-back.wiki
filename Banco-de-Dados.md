@@ -32,6 +32,8 @@ Revisores: Fábio Almeida, Fabrício Pujol, Eduardo José Silva.
 	Abrir arquivo: simulados-back\app\config\config.json 
 	
 	e garantir que o teu workbench esteja configurado de acordo com as informações contidas no arquivo.
+        * para alterar a senha verifique:  [Alterar Password](http://www.sesan.gob.gt/dashboard/docs/reset-mysql-password.html)
+
         
 4. Inicie a API e ele irá gerar as tabelas automaticamente se elas ainda não existirem:
 
